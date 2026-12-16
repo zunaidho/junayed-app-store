@@ -1,0 +1,30 @@
+Requirement already satisfied: gdown in /usr/local/python/3.14.2/lib/python3.14/site-packages (6.5.2)
+Requirement already satisfied: beautifulsoup4 in /home/codespace/.local/lib/python3.14/site-packages (from gdown) (4.15.0)
+Requirement already satisfied: filelock in /usr/local/python/3.14.2/lib/python3.14/site-packages (from gdown) (4.6.1)
+Requirement already satisfied: requests[socks] in /home/codespace/.local/lib/python3.14/site-packages (from gdown) (2.34.2)
+Requirement already satisfied: tqdm in /usr/local/python/3.14.2/lib/python3.14/site-packages (from gdown) (4.70.2)
+Requirement already satisfied: urllib3 in /home/codespace/.local/lib/python3.14/site-packages (from gdown) (2.8.0)
+Requirement already satisfied: soupsieve>=1.6.1 in /home/codespace/.local/lib/python3.14/site-packages (from beautifulsoup4->gdown) (3.0.4)
+Requirement already satisfied: typing-extensions>=4.0.0 in /home/codespace/.local/lib/python3.14/site-packages (from beautifulsoup4->gdown) (4.16.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in /home/codespace/.local/lib/python3.14/site-packages (from requests[socks]->gdown) (3.5.2)
+Requirement already satisfied: idna<4,>=2.5 in /home/codespace/.local/lib/python3.14/site-packages (from requests[socks]->gdown) (3.20)
+Requirement already satisfied: certifi>=2023.5.7 in /home/codespace/.local/lib/python3.14/site-packages (from requests[socks]->gdown) (2026.10.23)
+Requirement already satisfied: PySocks!=1.5.7,>=1.5.6 in /usr/local/python/3.14.2/lib/python3.14/site-packages (from requests[socks]->gdown) (1.7.1)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: python3 -m pip install --upgrade pip
+pip_exit:0
+Using cookies from /home/codespace/.cache/gdown/cookies.txt
+Failed to retrieve file url:
+
+	Cannot retrieve the public link of the file. You may need to change
+	the permission to 'Anyone with the link', or have had many accesses.
+	Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=1YeyCfcn3WGQghyjgxSqvo-M47WL-zjrk
+
+but Gdown can't. Please check connections and permissions.
+gdown_exit:1
+ls: cannot access '/tmp/cromite-junayed.apk': No such file or directory
