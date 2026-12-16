@@ -1,0 +1,29 @@
+name: Release v1
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Cromite APK from Google Drive
+        run: |
+          python -m pip install --quiet gdown
+          python -m gdown --id 1YeyCfcn3WGQghyjgxSqvo-M47WL-zjrk -O cromite-junayed.apk
+          ls -lh cromite-junayed.apk
+          file cromite-junayed.apk
+          test "$(stat -c%s cromite-junayed.apk)" -gt 100000000
+      - name: Create release v1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release create v1 cromite-junayed.apk --title "v1" --notes "Cromite APK" || gh release upload v1 cromite-junayed.apk --clobber
