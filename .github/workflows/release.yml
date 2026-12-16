@@ -17,7 +17,7 @@ jobs:
       - name: Download Cromite APK from Google Drive
         run: |
           python -m pip install --quiet gdown
-          python -m gdown --id 1YeyCfcn3WGQghyjgxSqvo-M47WL-zjrk -O cromite-junayed.apk
+          python -m gdown 1YeyCfcn3WGQghyjgxSqvo-M47WL-zjrk -O cromite-junayed.apk
           ls -lh cromite-junayed.apk
           file cromite-junayed.apk
           test "$(stat -c%s cromite-junayed.apk)" -gt 100000000
